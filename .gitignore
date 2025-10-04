@@ -1,0 +1,43 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.pnpm-store/
+.deno/
+
+# Env & local config
+.env
+.env.local
+.env.*.local
+# Provide a sample instead:
+!.env.example
+
+# Build artifacts
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+*.iml
+
+# Logs & runtime
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
