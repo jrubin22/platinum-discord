@@ -40,4 +40,4 @@ pids/
 *.pid
 *.seed
 *.pid.lock
-*.player-script.js
+*player-script.js
